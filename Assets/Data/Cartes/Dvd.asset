@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: Dvd
+  m_EditorClassIdentifier: 
+  id: 14
+  titre: Un DVD
+  description: Simple Couche Simple Face
+  image: {fileID: 21300000, guid: 2d8066e8f22924196950a97792ce9f39, type: 3}
+  octetsXo: 4,7 Go
+  octets: 4 700 000 000
+  commentaire: "Con\xE7u pour remplacer le CD sans augmenter la taille physique,
+    le DVD a \xE9t\xE9 tr\xE8s rapidement d\xE9tr\xF4n\xE9.  "

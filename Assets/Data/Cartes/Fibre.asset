@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: Fibre
+  m_EditorClassIdentifier: 
+  id: 19
+  titre: Record 2022 de transfert
+  description: "de donn\xE9es dans une fibre optique par seconde !"
+  image: {fileID: 21300000, guid: c6e97e6e49c91491e8c0ffd43e9cb88b, type: 3}
+  octetsXo: 1,02 Po
+  octets: 1 020 000 000 000 000
+  commentaire: "Ce c\xE2ble peut transmettre 10 millions de flux vid\xE9os en technologie
+    8k (oui, c'est plus que le 4k). "

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: BluRay
+  m_EditorClassIdentifier: 
+  id: 15
+  titre: Un Blu-Ray
+  description: double couche
+  image: {fileID: 21300000, guid: 91d49b46a3b9d4a24845e7dfbaa1d6df, type: 3}
+  octetsXo: 50 Go
+  octets: 50 000 000 000
+  commentaire: "Con\xE7u pour remplacer le DVD, le Blu-Ray offre une densit\xE9 de
+    stockage forte et la possibilit\xE9 de multiplier les couches. \nCependant, m\xEAme
+    ce format est frapp\xE9 d'obsolescence, les r\xE9seaux informatiques rendant
+    aujourd'hui possible la d\xE9mat\xE9rialisation des contenus (cloud). "
+  difficile: 1

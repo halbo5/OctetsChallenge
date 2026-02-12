@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: CDAudio
+  m_EditorClassIdentifier: 
+  id: 24
+  titre: Un CD Audio
+  description: Le volume maximal qu'on peut stocker
+  image: {fileID: 21300000, guid: e22b36ba3fe1948369b1a0562554d760, type: 3}
+  octetsXo: 700 Mo
+  octets: 700 000 000
+  commentaire: 'On pouvait stocker 74 minutes de musique sur ce support dans le format
+    audio classique, soit 8,8 Mo par minute environ. '

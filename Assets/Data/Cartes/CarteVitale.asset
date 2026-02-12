@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: CarteVitale
+  m_EditorClassIdentifier: 
+  id: 23
+  titre: La carte vitale 2
+  description: stockage sur la puce
+  image: {fileID: 21300000, guid: 539717da280d6439ba54e94eda55a2e2, type: 3}
+  octetsXo: 32 ko
+  octets: 32 000
+  commentaire: "Les cartes \xE0 puces peuvent contenir de 4 Ko \xE0 plusieurs Mo
+    selon les technologies utilis\xE9es, mais leur dur\xE9e de vie rend difficile
+    une \xE9volution globale pour tous, car il faut s'assurer que les anciennes cartes
+    restent utilisables. "

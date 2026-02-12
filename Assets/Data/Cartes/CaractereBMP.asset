@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: CaractereBMP
+  m_EditorClassIdentifier: 
+  id: 6
+  titre: "Le caract\xE8re ci-dessus"
+  description: sous forme d'image de 89x89 pixels au format BMP (bitmap), le format
+    le plus basique possible
+  image: {fileID: 8964144862498730844, guid: 180068819691a466cac28be84e626507, type: 3}
+  octetsXo: 18,1 ko
+  octets: 18100
+  commentaire: "Sous sa forme graphique, ce symbole p\xE8se 4525 fois plus lourd
+    que sa forme textuelle. Et oui, un texte scann\xE9 sous forme d'image et un texte
+    produit par un logiciel, m\xEAme enregistr\xE9s dans le m\xEAme format, ne p\xE8sent
+    pas le m\xEAme poids !\n(Il s'agit du caract\xE8re de l'alphabet cun\xE9iforme
+    Ugaritique - de Ugarit, port antique au Nord de la Syrie red\xE9couvert en 1928
+    - qui repr\xE9sente le son \"d\").  "

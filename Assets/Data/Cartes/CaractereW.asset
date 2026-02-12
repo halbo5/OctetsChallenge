@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: CaractereW
+  m_EditorClassIdentifier: 
+  id: 7
+  titre: "Le caract\xE8re \"W\""
+  description: "sous forme d'une image 80x80 pixels, au format Jpeg, qualit\xE9 80%"
+  image: {fileID: 21300000, guid: 92300cb51f3cf469ba0a9d943ad03365, type: 3}
+  octetsXo: 10 ko
+  octets: 10 000
+  commentaire: "Sous forme d'image, un texte prend beaucoup plus de place (ici, pr\xE8s
+    de 10.000 fois plus). C'est pourquoi une lettre scann\xE9e (=\"prise en photo\")
+    est beaucoup plus volumineuse que la lettre d'origine au format Word, par exemple."
+  difficile: 1

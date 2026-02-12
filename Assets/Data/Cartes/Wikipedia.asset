@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: Wikipedia
+  m_EditorClassIdentifier: 
+  id: 2
+  titre: Taille totale de Wikipedia
+  description: en 2021
+  image: {fileID: 21300000, guid: 5bc79301e4ed24c7a9ab6c7138b72827, type: 3}
+  octetsXo: 60 To
+  octets: 600 000 000 000 000
+  commentaire: "Cela comprend les textes des articles, les ressources graphiques
+    utilis\xE9es (images, logos, etc) ainsi que l'ensemble des changements de chaque
+    page au fils du temps (pour conserver l'historique)."

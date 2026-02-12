@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: Tryo
+  m_EditorClassIdentifier: 
+  id: 9
+  titre: '"L''hymne de nos campagnes"'
+  description: "Une chanson de 3'25 du groupe Tryo au format mp3 (de bonne qualit\xE9)"
+  image: {fileID: 21300000, guid: 5fde6cd54ef6f49dda0f12eecc65d8bb, type: 3}
+  octetsXo: 4,77 Mo
+  octets: 4 770 000
+  commentaire: "Le format MP3 est un format de compression \"avec pertes\". Plus
+    on accepte de perdre en qualit\xE9, plus le fichier est petit. La taille peut
+    ainsi varier pour un m\xEAme morceau. \nAvec 1,4 Mo/minute, le format MP3 prend
+    6 fois moins de place que le format \"qualit\xE9 CD\". "

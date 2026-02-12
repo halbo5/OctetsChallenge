@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: PhotoCampus
+  m_EditorClassIdentifier: 
+  id: 8
+  titre: Une photo de campus
+  description: prise avec un Samsung Galaxy A51 (48 Megapixels) au format Jpeg
+  image: {fileID: 6008760318901352449, guid: 4322e6bc90c2846e7a2384f2f758c1ff, type: 3}
+  octetsXo: 11,51 Mo
+  octets: 11 510 000
+  commentaire: "Plus grande qualit\xE9 rime avec plus grande taille de fichier. Prendre
+    une photo est devenu tellement simple qu'on oublie que lorsqu'on ne fait jamais
+    de tri dans les 20 prises de vue du m\xEAme sujet, on gaspille de la place..."

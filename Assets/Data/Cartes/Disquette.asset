@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d03bba24a2d54eed82d83f3927abf6b, type: 3}
+  m_Name: Disquette
+  m_EditorClassIdentifier: 
+  id: 13
+  titre: "Une disquette 3\"5 double densit\xE9"
+  description: "telle qu'on les utilisait pour stocker des fichiers en l'an 2000,
+    l'ann\xE9e futuriste la plus vieille !"
+  image: {fileID: 21300000, guid: 14828dbdf0b174c5da03002b2c91c403, type: 3}
+  octetsXo: 1,44 Mo
+  octets: 1 440 000
+  commentaire: "Ce format a heureusement disparu, mais il perdure souvent dans la
+    repr\xE9sentation du bouton \"Enregistrer\" dans une barre d'outil. "
+  difficile: 1
