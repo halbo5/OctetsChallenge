@@ -5,8 +5,6 @@ using System.Linq;
 using _Scripts._Scripts;
 using _Scripts.tutos;
 using TMPro;
-using Unity.Netcode;
-using Unity.Services.Relay.Models;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = UnityEngine.Random;
@@ -312,31 +310,6 @@ namespace _Scripts
             }
             vueEnsemble.SetActive(false);
         }
-        #endregion
-
-        #region Network
-
-        public void SubmitNbCartesBienPlacees()
-        {
-            if (NetworkManager.Singleton.IsServer && !NetworkManager.Singleton.IsClient)
-            {
-                foreach (ulong uid in NetworkManager.Singleton.ConnectedClientsIds)
-                {
-                    var playerObject = NetworkManager.Singleton.SpawnManager.GetPlayerNetworkObject(uid);
-                    var player = playerObject.GetComponent<OctetsPlayer>();
-                    Debug.Log("Envoi du nombre de cartes bien placées à " + player.OwnerClientId);
-                    player.VerifierCartes();
-                }
-            }
-            else if (NetworkManager.Singleton.IsClient)
-            {
-                var playerObject = NetworkManager.Singleton.SpawnManager.GetLocalPlayerObject();
-                var player = playerObject.GetComponent<OctetsPlayer>();
-                player.VerifierCartes();
-                Debug.Log("Envoi du nombre de cartes bien placées au serveur");
-            }
-        }
-
         #endregion
         
     }

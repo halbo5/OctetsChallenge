@@ -1,5 +1,4 @@
 using TMPro;
-using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -15,26 +14,10 @@ namespace _Scripts.Intro
         private void Start()
         {
             ParametrerDifficulteParDefaut();
-            if (!NetworkManager.Singleton.IsClient && !NetworkManager.Singleton.IsServer)
-                messageText.text = "Non connecté";
-            if (NetworkManager.Singleton == null)
-                messageText.text = "Gestionnaire de réseau introuvable";
         }
         public void LoadScene(string s)
         {
             SceneManager.LoadScene(s);
-        }
-
-        public void StartServer()
-        {
-            NetworkManager.Singleton.StartServer();
-            LoadScene("Octets");
-        }
-
-        public void StartClient()
-        {
-            NetworkManager.Singleton.StartClient();
-            LoadScene("Octets");
         }
 
         public void ParametrerDifficulte()
